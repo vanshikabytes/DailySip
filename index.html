@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DailySip – Water Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">💧 Daily Water Tracker</h1>
+
+    <div class="glass-container">
+      <div class="big-glass">
+        <div class="fill" id="fill"></div>
+        <div class="remained" id="remained">2L Remained</div>
+      </div>
+    </div>
+    <p class="text">Select how many glasses you've had:</p>
+    
+    <div class="cups" id="cups">
+      <!-- 8 glasses -->
+      <div class="cup small">250ml</div>
+      <div class="cup small">250ml</div>
+      <div class="cup small">250ml</div>
+      <div class="cup small">250ml</div>
+      <div class="cup small">250ml</div>
+      <div class="cup small">250ml</div>
+      <div class="cup small">250ml</div>
+      <div class="cup small">250ml</div>
+    </div>
+
+    <p class="message" id="message">Let's get started!</p>
+
+    <button class="reset-btn" id="reset">Reset</button>
+    <div class="tip-box">
+      💡 Hydration Tip: <span id="hydration-tip">Stay hydrated!</span>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
